@@ -1,0 +1,21 @@
+DATA QUALITY REPORT – FLEXIMART ETL PIPELINE
+=============================================
+
+1. Customers Data
+Records processed      : 16
+Duplicates removed     : 0
+Missing emails handled : 0
+Records loaded         : 16
+
+2. Products Data
+Records processed      : 20
+Missing prices handled : 0
+Records loaded         : 20
+
+3. Sales Data
+Records processed      : 35
+Duplicates removed     : 0
+Missing IDs handled    : 0
+Records loaded         : 35
+
+ETL completed successfully without errors.
