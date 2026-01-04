@@ -19,6 +19,5 @@ Thumbs.db
 # Large files
 *.zip
 
-# MongoDB Compass
-**/compass-connections.json
+
 
